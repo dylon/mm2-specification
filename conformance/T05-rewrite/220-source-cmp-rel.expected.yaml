@@ -1,0 +1,19 @@
+final_space: |
+  (VAL X)
+  (VAL Y)
+  (VAL Z)
+  (rel X X ==)
+  (rel X Y !=)
+  (rel X Z !=)
+  (rel Y X !=)
+  (rel Y Y ==)
+  (rel Y Z !=)
+  (rel Z X !=)
+  (rel Z Y !=)
+  (rel Z Z ==)
+stdout: ""
+terminates: true
+profile: Kernel
+sub_profile: ST
+features: []
+tags: [extracted]

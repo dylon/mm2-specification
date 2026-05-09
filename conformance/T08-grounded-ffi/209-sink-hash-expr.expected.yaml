@@ -1,0 +1,11 @@
+final_space: |
+  (myexpr (foo $a $a (bar baz)))
+  (myexpr symbols)
+  (result XoicVnQv2bk)
+  (result tspt4QCdRB8)
+stdout: ""
+terminates: true
+profile: Core
+sub_profile: ST
+features: [grounding]
+tags: [extracted]

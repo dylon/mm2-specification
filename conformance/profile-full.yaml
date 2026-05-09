@@ -1,0 +1,23 @@
+profile: Full
+notes: |
+  Full profile = Core + §14 concurrency + §18 feature gates + §19
+  bisimilarity + all reserved capability extensions.
+
+  Required test suites: T01–T13.
+
+  Concurrency sub-profile: ST is required in v0.1.0. MT-Shared,
+  MT-Snapshot, and MT-Partitioned are reserved sub-profiles — Full
+  conformance does NOT require any MT support today, but T13 ships
+  ST-trivial fixtures plus skeleton MT placeholders for future
+  promotion.
+
+  Required features: grounding, specialize_io.
+  Optional features: wasm, z3, periodic_merkleize.
+
+  All sink and source heads listed in §B (including feature-gated
+  ones) MUST be either implemented or reject calls with an
+  EvalError carrying the corresponding §B head name.
+
+features: [grounding, specialize_io]
+
+expected_failures: []

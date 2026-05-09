@@ -1,0 +1,17 @@
+; Source: MORK-main/kernel/src/main.rs:2725 (fn sink_exec_remove_trigger)
+;; Extracted by verification/extract-inline-tests.py.
+(state ready)
+
+(exec 0
+  (, (state ready))
+  (O (- (state ready))
+     (+ (trigger x))))
+
+(exec 1
+  (, (trigger x))
+  (O (+ (error x))
+     (- (trigger x))))
+
+(exec 2
+  (, (trigger x))
+  (O (+ (add x))))

@@ -1,0 +1,19 @@
+; Source: MORK-main/kernel/src/main.rs:4943 (fn linear_alternating)
+;; Extracted by verification/extract-inline-tests.py.
+((step meet)
+ (, (num $1) )
+ (, (tojoin (M $1))
+    (tojoin (W $1)) ))
+
+((step join)
+ (, (tojoin (M $1))
+    (tojoin (W $1)) )
+ (, (num (C $1)) ))
+
+(num Z)
+
+(exec (metta 0)
+      (, (exec (metta $k) $p1 $t1) (succ $k $sk)
+         ((step meet) $p0 $t0) ((step join) $p2 $t2) )
+      (, (exec (0 meet) $p0 $t0) (exec (1 join) $p2 $t2)
+         (exec (metta $sk) $p1 $t1) ))

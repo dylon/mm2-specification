@@ -1,0 +1,9 @@
+final_space: |
+  (continue bar)
+  SUCCESS
+stdout: ""
+terminates: true
+profile: Kernel
+sub_profile: ST
+features: []
+tags: [extracted]

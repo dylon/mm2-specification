@@ -1,0 +1,13 @@
+; Source: MORK-main/kernel/src/main.rs:1964 (fn source_sink_annihilate)
+;; Extracted by verification/extract-inline-tests.py.
+((+) (foo $x) (continue $x))
+((-) ($x bar) SUCCESS)
+(exec 0 (I (== ((+) $loc $repos)
+               $l)
+           (== ((-) $loc $lepos)
+               $r) )
+        (O (- $l)
+           (- $r)
+           (+ $repos)
+           (+ $lepos) )
+)

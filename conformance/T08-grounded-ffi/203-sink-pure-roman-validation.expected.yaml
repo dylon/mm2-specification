@@ -1,0 +1,20 @@
+final_space: |
+  (func div_f32)
+  (func max_f32)
+  (func min_f32)
+  (func sub_f32)
+  (func sum_f32)
+  (func product_f32)
+  (pair 0.329 1.230)
+  (result div_f32 0.26747966)
+  (result max_f32 1.23)
+  (result min_f32 0.329)
+  (result sub_f32 -0.901)
+  (result sum_f32 1.559)
+  (result product_f32 0.40467)
+stdout: ""
+terminates: true
+profile: Core
+sub_profile: ST
+features: [grounding]
+tags: [extracted]

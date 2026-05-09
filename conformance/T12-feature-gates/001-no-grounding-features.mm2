@@ -1,0 +1,6 @@
+; Feature-gate test: programs with no grounded sinks pass under
+;; any feature configuration (Kernel / Core / Full, with or without
+;; specialize_io). This is a Kernel-profile fixture.
+
+(no-features-needed)
+(exec 0 (, (no-features-needed)) (, (just-rewriting)))

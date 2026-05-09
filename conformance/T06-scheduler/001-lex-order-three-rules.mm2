@@ -1,0 +1,7 @@
+; Three rules with loci 0, 1, 2 fire in lex order.
+;; Verifies SCH-LEX-ORDER per spec §07.3.
+
+(input)
+(exec 0 (, (input)) (, (phase-a)))
+(exec 1 (, (phase-a)) (, (phase-b)))
+(exec 2 (, (phase-b)) (, (phase-c)))

@@ -1,0 +1,17 @@
+final_space: |
+  (input)
+  (phase-a)
+  (phase-b)
+  (phase-c)
+stdout: ""
+terminates: true
+profile: Kernel
+sub_profile: ST
+features: []
+tags: [scheduler, lex-order, sequential]
+notes: |
+  Verifies §07.3 SCH-LEX-ORDER. Loci 0 < 1 < 2, so:
+    - locus-0 fires first, adding (phase-a) and consuming itself.
+    - locus-1 fires next on the new (phase-a), adding (phase-b).
+    - locus-2 fires last on (phase-b), adding (phase-c).
+  Final space contains (input), (phase-a), (phase-b), (phase-c).

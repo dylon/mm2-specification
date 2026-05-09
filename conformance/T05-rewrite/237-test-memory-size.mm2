@@ -1,0 +1,60 @@
+; Source: MORK-main/kernel/src/main.rs:5145 (fn test_memory_size)
+;; Extracted by verification/extract-inline-tests.py.
+; Terms: M, N ::= 1 | M[s] | λM | M N
+; Substitutions: s, t ::= id | ↑ | M . s | s ◦ t
+
+; beta (λM) N → M[N . id]
+(rule beta ((lambda $M) @ $N) (clos $M ($N . id)))
+
+; clos-var 1[M . s] → M
+(rule clos-var (clos 1 ($M . $s)) $M)
+
+; clos-clos M[s][t] → M[s ◦ t]
+(rule clos-clos (clos (clos $M $s) $t) (clos $M ($s o $t)))
+
+; clos-lam (λM)[s] → λ(M[1 . (s ◦ ↑)])
+(rule clos-lam (clos (lambda $M) $s) (lambda (clos $M (1 . ($s o ^)))))
+
+; clos-app (M N)[s] → M[s] N[s]
+(rule clos-app (clos ($M @ $N) $s) ((clos $M $s) @ (clos $N $s)))
+
+; clos-var-id 1[id] → 1
+(rule clos-var-id (clos 1 id) 1)
+
+; comp-id-L id ◦ s → s
+(rule comp-id-L (id o $s) $s)
+
+; comp-shift-id ↑ ◦ id → ↑
+(rule comp-shift-id (^ o id) ^)
+
+; comp-shift ↑ ◦ (M . s) → s
+(rule comp-shift (^ o ($M . $s)) $s)
+
+; comp-cons (M . s) ◦ t → M[t] . (s ◦ t)
+(rule comp-cons (($M . $s) o $t) ((clos $M $t) . ($s o $t)))
+
+; comp-comp (s1 ◦ s2) ◦ s3 → s1 ◦ (s2 ◦ s3)
+(rule comp-comp (($s1 o $s2) o $s3) ($s1 o ($s2 o $s3)))
+
+(succ 0 1) (succ 1 2) (succ 2 3) (succ 3 4)
+(step 0 ((lambda 1) @ A)) ; A
+
+(exec 10 (, (rule $a $lhs $middle) (rule $b $middle $rhs))
+         (, (rule ($a $b) $lhs $rhs))  ) ; only if lhs -> rhs is reducing "is a rewiring in our case"
+(exec 11 (, (rule $a $lhs $middle) (rule $b $middle $rhs))
+         (, (rule ($a $b) $lhs $rhs))  ) ; only if lhs -> rhs is reducing "is a rewiring in our case"
+(exec 12 (, (rule $a $lhs $middle) (rule $b $middle $rhs))
+         (, (rule ($a $b) $lhs $rhs))  ) ;  only if lhs -> rhs is reducing "is a rewiring in our case"
+;(exec 13 (, (rule $a $lhs $middle) (rule $b $middle $rhs))
+;         (, (rule ($a $b) $lhs $rhs))  )
+
+; find the rules that just concern themselves with substitution and compose them into "macro substitution steps"
+(exec 15 (, (rule (((beta $x) $y) beta) $_ $_) (rule ($x $y) $right_after_beta $right_before_next_beta))
+         (, (rule inter_beta $right_after_beta $right_before_next_beta))  )
+
+(exec 20 (, (rule $r $lhs $rhs) (step $i $lhs) (succ $i $si)) (, (step $si $rhs)))
+(exec 21 (, (rule $r $lhs $rhs) (step $i $lhs) (succ $i $si)) (, (step $si $rhs)))
+(exec 22 (, (rule $r $lhs $rhs) (step $i $lhs) (succ $i $si)) (, (step $si $rhs)))
+(exec 23 (, (rule $r $lhs $rhs) (step $i $lhs) (succ $i $si)) (, (step $si $rhs)))
+
+(exec 30 (, (rule $which $lhs $rhs)) (, (which $lhs $rhs)))

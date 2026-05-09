@@ -1,0 +1,12 @@
+; Source: MORK-main/kernel/src/main.rs:985 (fn sink_pure_roman_validation)
+;; Extracted by verification/extract-inline-tests.py.
+(pair 0.329 1.230)
+(func max_f32)
+(func min_f32)
+(func sub_f32)
+(func div_f32)
+(func sum_f32)
+(func product_f32)
+
+(exec 0 (, (pair $x $y) (func $func))
+        (O (pure (result $func $z) $z (f32_to_string ($func (f32_from_string $x) (f32_from_string $y))) )))

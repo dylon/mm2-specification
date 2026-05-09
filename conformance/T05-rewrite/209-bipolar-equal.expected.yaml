@@ -1,0 +1,9 @@
+final_space: |
+  (Something (X $a X $a))
+  MATCHED
+stdout: ""
+terminates: true
+profile: Kernel
+sub_profile: ST
+features: []
+tags: [extracted]

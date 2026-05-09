@@ -1,0 +1,8 @@
+; Source: MORK-main/kernel/src/main.rs:1162 (fn sink_hash_expr)
+;; Extracted by verification/extract-inline-tests.py.
+(myexpr (foo $q $q (bar baz)))
+(myexpr symbols)
+
+(exec 0 (, (myexpr $x))
+        (O (pure (result $i) $i (encode_base64url (i128_as_i64 (hash_expr (' $x))))))
+)

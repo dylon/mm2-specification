@@ -1,0 +1,6 @@
+; Source: MORK-main/kernel/src/main.rs:1801 (fn source_space_two_bipolar_equal_crossed)
+;; Extracted by verification/extract-inline-tests.py.
+(exec 0 (I (BTM (Something $x $y)) (BTM (Else $x $y))) (, (MATCHED $x $y) ))
+
+(Something (foo $x) (foo $x))
+(Else ($x bar) ($x bar))

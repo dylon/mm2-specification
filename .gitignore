@@ -1,0 +1,30 @@
+# Coq / Rocq build artifacts
+*.vo
+*.vok
+*.vos
+*.glob
+*.aux
+.lia.cache
+.coqdeps.d
+mechanization/Makefile.coq
+mechanization/Makefile.coq.conf
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.venv/
+
+# OS / editor cruft
+.DS_Store
+*.swp
+*~
+
+# Conformance harness scratch
+conformance/.cache/
+verification/.cache/
+
+# Generated diagrams
+docs/**/*.png.tmp
+docs/**/*.svg.tmp

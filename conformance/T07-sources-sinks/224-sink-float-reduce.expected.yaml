@@ -1,0 +1,11 @@
+final_space: |
+  (max 990.2)
+  (min -889.2)
+  (sum 18208.30559999999)
+  (prod 103014739461697900000000000000000)
+stdout: ""
+terminates: true
+profile: Kernel
+sub_profile: ST
+features: []
+tags: [extracted]

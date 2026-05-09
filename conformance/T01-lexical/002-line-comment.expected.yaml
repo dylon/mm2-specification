@@ -1,0 +1,9 @@
+final_space: |
+  (bar)
+  (foo)
+stdout: ""
+terminates: true
+profile: Kernel
+sub_profile: ST
+features: []
+tags: [comment, parser]

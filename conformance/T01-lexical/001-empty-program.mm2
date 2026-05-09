@@ -1,0 +1,4 @@
+; Source: hand-authored. Empty program (only whitespace and comments).
+;; Tests that an empty / comment-only program is accepted by the parser
+;; and produces an empty final space.
+

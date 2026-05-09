@@ -1,0 +1,10 @@
+final_space: |
+  (LHS (foo $a))
+  (REM (RHS ($a bar)))
+  (RHS ($a bar))
+stdout: ""
+terminates: true
+profile: Kernel
+sub_profile: ST
+features: []
+tags: [extracted]

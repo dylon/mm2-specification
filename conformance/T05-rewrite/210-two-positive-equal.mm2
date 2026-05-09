@@ -1,0 +1,6 @@
+; Source: MORK-main/kernel/src/main.rs:578 (fn two_positive_equal)
+;; Extracted by verification/extract-inline-tests.py.
+(exec 0 (, (Something $x $x) (Else $y $y)) (, MATCHED))
+
+(Something (foo bar) (foo bar))
+(Else (bar baz) (bar baz))

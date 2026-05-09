@@ -1,0 +1,21 @@
+final_space: |
+  (parent bob carol)
+  (parent alice bob)
+  (parent carol dave)
+  (ancestor bob dave)
+  (ancestor bob carol)
+  (ancestor alice bob)
+  (ancestor alice carol)
+  (ancestor carol dave)
+stdout: ""
+terminates: true
+profile: Kernel
+sub_profile: ST
+features: []
+tags: [rewrite, ancestor, reflective]
+notes: |
+  Output order reflects encoded-byte-prefix ordering, not text-
+  alphabetical. (parent ...) atoms have a smaller arity prefix than
+  (ancestor ...) due to symbol-size differences.
+  The reflective rule (exec 1 ...) drives generation of all
+  ancestors via repeated re-emission of itself.

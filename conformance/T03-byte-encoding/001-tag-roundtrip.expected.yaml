@@ -1,0 +1,14 @@
+final_space: |
+  (small)
+  (nested (deep (atom 1 2 3)))
+  (with-vars $a $b $a)
+stdout: ""
+terminates: true
+profile: Kernel
+sub_profile: ST
+features: []
+tags: [byte-encoding, roundtrip]
+notes: |
+  Output is in encoded-byte order: Arity(1) < Arity(2) < Arity(4).
+  Variables interned per top-level expression: $a $b $a means
+  NewVar, NewVar, VarRef(0).

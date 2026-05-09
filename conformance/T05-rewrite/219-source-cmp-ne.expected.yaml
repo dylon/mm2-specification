@@ -1,0 +1,16 @@
+final_space: |
+  (OUT (X != Y))
+  (OUT (X != Z))
+  (OUT (Y != X))
+  (OUT (Y != Z))
+  (OUT (Z != X))
+  (OUT (Z != Y))
+  (VAL X)
+  (VAL Y)
+  (VAL Z)
+stdout: ""
+terminates: true
+profile: Kernel
+sub_profile: ST
+features: []
+tags: [extracted]

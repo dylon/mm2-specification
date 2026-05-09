@@ -1,0 +1,13 @@
+MORK CLI
+
+Usage: mork <COMMAND>
+
+Commands:
+  bench    
+  test     
+  run      
+  convert  
+  help     Print this message or the help of the given subcommand(s)
+
+Options:
+  -h, --help  Print help

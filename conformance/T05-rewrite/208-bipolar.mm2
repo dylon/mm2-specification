@@ -1,0 +1,5 @@
+; Source: MORK-main/kernel/src/main.rs:529 (fn bipolar)
+;; Extracted by verification/extract-inline-tests.py.
+(exec 0 (, (Something (very $unspecific))) (, MATCHED))
+
+(Something ($unspecific specific))

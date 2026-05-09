@@ -1,0 +1,9 @@
+final_space: |
+  (mysym foo)
+  (result foo)
+stdout: ""
+terminates: true
+profile: Core
+sub_profile: ST
+features: [grounding]
+tags: [extracted]

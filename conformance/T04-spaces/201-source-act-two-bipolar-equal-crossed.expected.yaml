@@ -1,0 +1,9 @@
+final_space: |
+  (Else ($a bar) ($a bar))
+  (Something (foo $a) (foo $a))
+stdout: ""
+terminates: true
+profile: Kernel
+sub_profile: ST
+features: []
+tags: [extracted]

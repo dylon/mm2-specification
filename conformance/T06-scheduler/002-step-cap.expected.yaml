@@ -1,0 +1,14 @@
+final_space: |
+  (final Z)
+  (seed Z)
+  (tick Z)
+stdout: ""
+terminates: true
+profile: Kernel
+sub_profile: ST
+features: []
+tags: [scheduler, halt-empty-exec]
+notes: |
+  Verifies SCH-HALT-EMPTY: after the single `(exec (clocked Z) ...)`
+  rule fires once and consumes itself, no rules remain in the space,
+  so the loop halts naturally.

@@ -1,0 +1,23 @@
+; Source: MORK-main/kernel/src/main.rs:1436 (fn bench_pattern_mining_lensy)
+;; Extracted by verification/extract-inline-tests.py.
+(lensOf ($f $x) $x $i ($f $i))
+(lensOf ($f $x $y) $x $i ($f $i $y))
+(lensOf ($f $x $y) $y $i ($f $x $i))
+(lensOf ($f $x $y $z) $x $i ($f $i $y $z))
+(lensOf ($f $x $y $z) $y $i ($f $x $i $z))
+(lensOf ($f $x $y $z) $z $i ($f $x $y $i))
+(lensOf ($f $x $y $z $w) $x $i ($f $i $y $z $w))
+(lensOf ($f $x $y $z $w) $y $i ($f $x $i $z $w))
+(lensOf ($f $x $y $z $w) $z $i ($f $x $y $i $w))
+(lensOf ($f $x $y $z $w) $w $i ($f $x $y $z $i))
+
+(exec (0 0) (, (data $x)) (, ((peel 0) $x $y (data $y)) ))
+(exec (1 0)
+   (, (exec (1 $l) $ps $ts) (succ $l $nl))
+   (, (exec (1 $nl) $ps $ts)
+      (exec (1 0) (, ((peel $l) $e $yc $xc ) (lensOf $e $se $y $yc))
+                  (, ((peel $nl) $se $y $xc)))))
+
+
+(exec (2 0) (, ((peel $_) (NP (DT the) (VBN proposed) (NN $x)) $q $y))
+        (, (found the_proposed $x $y)))

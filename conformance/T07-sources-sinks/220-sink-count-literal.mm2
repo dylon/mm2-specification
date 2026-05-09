@@ -1,0 +1,7 @@
+; Source: MORK-main/kernel/src/main.rs:2473 (fn sink_count_literal)
+;; Extracted by verification/extract-inline-tests.py.
+(foo 1) (foo 2) (foo 3)
+(bar x) (bar y)
+(baz P) (baz Q) (baz R)
+(exec 0 (, (foo $x) (bar $y) (baz $z)) (O (count (all eighteen) 18 (cux $z $y $x))))
+(exec 0 (, (foo $x) (bar $y) (baz $z)) (O (count (all sixteen) 16 (cux $z $y $x))))

@@ -1,0 +1,6 @@
+; Source: MORK-main/kernel/src/main.rs:2132 (fn sink_two_bipolar_equal_crossed)
+;; Extracted by verification/extract-inline-tests.py.
+(exec 0 (, (Something $x $y) (Else $x $y)) (O (+ (MATCHED $x $y))))
+
+(Something (foo $x) (foo $x))
+(Else ($x bar) ($x bar))

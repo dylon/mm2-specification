@@ -1,0 +1,9 @@
+; The presence of --aux-path is a CLI feature; this fixture's body
+;; is the main file. The harness MAY pass auxiliary paths but the
+;; default run-conformance.py invocation does not.
+;;
+;; This fixture verifies that mork run with no --aux-path succeeds
+;; on a self-contained program.
+
+(self-contained 1)
+(exec 0 (, (self-contained $x)) (, (echo $x)))

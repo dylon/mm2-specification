@@ -1,0 +1,20 @@
+profile: Core
+notes: |
+  Core profile = Kernel + chapters §08 matching, §13 stdlib std.mm2,
+  §15 grounded extensions, §17 priority idioms.
+
+  Required test suites: T01–T11.
+
+  std.mm2 SHALL be auto-loaded (per §13.3); programs may rely on
+  (std (get ...)) facts without explicit --aux-path.
+
+  Grounded sinks (pure ...) ARE available since the `grounding`
+  feature is required for Core.
+
+  Optional features: wasm, z3, periodic_merkleize.
+
+  Concurrency sub-profile: ST.
+
+features: [grounding]
+
+expected_failures: []

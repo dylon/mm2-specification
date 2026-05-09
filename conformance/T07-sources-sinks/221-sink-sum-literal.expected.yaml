@@ -1,0 +1,11 @@
+final_space: |
+  (correct)
+  (foo 1)
+  (foo 2)
+  (foo 3)
+stdout: ""
+terminates: true
+profile: Kernel
+sub_profile: ST
+features: []
+tags: [extracted]

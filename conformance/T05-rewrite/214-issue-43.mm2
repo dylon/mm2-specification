@@ -1,0 +1,6 @@
+; Source: MORK-main/kernel/src/main.rs:764 (fn issue_43)
+;; Extracted by verification/extract-inline-tests.py.
+(data (0 1))
+(l $a $a)
+(((. $a) $a) lp 0 1)
+(exec 2 (, (((. (lp $a)) $a) lp 0 1)) (, T))

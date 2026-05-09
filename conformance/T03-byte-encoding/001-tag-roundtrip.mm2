@@ -1,0 +1,5 @@
+; A program containing examples of every tag class:
+;; Arity, SymbolSize, NewVar, VarRef.
+(small)
+(nested (deep (atom 1 2 3)))
+(with-vars $a $b $a)

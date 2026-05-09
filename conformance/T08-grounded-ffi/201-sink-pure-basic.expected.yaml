@@ -1,0 +1,13 @@
+final_space: |
+  (A 0 123)
+  (A 1 racecar)
+  (A 2 "nipson anomemata me monan opsin")
+  (B 0 321)
+  (B 1 racecar)
+  (B 2 "nispo nanom em atamemona nospin")
+stdout: ""
+terminates: true
+profile: Core
+sub_profile: ST
+features: [grounding]
+tags: [extracted]

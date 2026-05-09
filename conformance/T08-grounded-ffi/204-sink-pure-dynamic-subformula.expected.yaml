@@ -1,0 +1,12 @@
+final_space: |
+  (result 0 128.7723)
+  (result 1 430.3821000000001)
+  (normalize $a (div_f64 (sum_f64 (f64_from_string 1.0) $a) (f64_from_string 10.0)))
+  (inputfile 0 (arg 1390) (arg 0.9257))
+  (inputfile 1 (arg 3490) (arg 1.2329))
+stdout: ""
+terminates: true
+profile: Core
+sub_profile: ST
+features: [grounding]
+tags: [extracted]

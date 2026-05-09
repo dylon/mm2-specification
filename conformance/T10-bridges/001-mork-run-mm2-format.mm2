@@ -1,0 +1,7 @@
+; Bridge fixtures verify alternate input formats. JSON and CSV bridges
+;; are exercised via `mork convert`, not `mork run`. This fixture
+;; verifies that the standard MM2 textual format passes through
+;; round-trip.
+
+(json-key alpha)
+(json-key beta)

@@ -1,0 +1,8 @@
+; Source: MORK-main/kernel/src/main.rs:2523 (fn sink_sum_sets)
+;; Extracted by verification/extract-inline-tests.py.
+(set ten 5) (set ten 3) (set ten 2)
+(set five 0) (set five 4) (set five 1)
+(set three 2) (set three 1)
+
+(exec 0 (, (set $s $x))
+        (O (sum (set $s contains $c elements) $c $x)  ))

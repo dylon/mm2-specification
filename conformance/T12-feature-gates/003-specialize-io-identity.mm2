@@ -1,0 +1,11 @@
+; Feature-gate test for F-GATE-IDENTITY (§18.5):
+;; the `specialize_io` feature is performance-only. The same program
+;; produces byte-identical observations with or without the feature.
+;; verification/feature-gate-identity.sh runs this and other T01-T07
+;; fixtures against both builds and asserts byte equality.
+
+(left a)
+(left b)
+(right c)
+(right d)
+(exec 0 (, (left $x) (right $y)) (, (paired $x $y)))

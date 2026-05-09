@@ -1,0 +1,7 @@
+; Source: MORK-main/kernel/src/main.rs:3229 (fn bench_sink_odd_even_sort)
+;; Extracted by verification/extract-inline-tests.py.
+((phase $p)  (, (parity $i $p) (succ $i $si) (A $i $e) (A $si $se) (lt $se $e))
+             (O (- (A $i $e)) (- (A $si $se)) (+ (A $i $se)) (+ (A $si $e))))
+(phase 0 odd) (phase 1 even)
+(exec repeat (, (A $k $_) (phase $kp $phase) ((phase $phase) $p0 $t0))
+             (, (exec ($k $kp) $p0 $t0)))

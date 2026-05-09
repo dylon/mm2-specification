@@ -1,0 +1,14 @@
+final_space: |
+  (out 0 ($a $a))
+  (out 1 (foo $a $b $b $c $d (bar baz) $e $f))
+  (set 0 (a a))
+  (set 0 (b b))
+  (set 1 (foo a $a $a $b $b (bar baz) (expr) (one)))
+  (set 1 (foo a $a $a $b $b (bar baz) E (one two)))
+  (set 1 (foo b $a $a $b $c (bar baz) E (one two three)))
+stdout: ""
+terminates: true
+profile: Kernel
+sub_profile: ST
+features: []
+tags: [extracted]

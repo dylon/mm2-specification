@@ -1,0 +1,3 @@
+; The (+ ...) sink inserts an atom into the space.
+(foo 1)
+(exec 0 (, (foo $x)) (O (+ (bar $x))))

@@ -1,0 +1,17 @@
+; Source: MORK-main/kernel/src/main.rs:3700 (fn bench_cm0)
+;; Extracted by verification/extract-inline-tests.py.
+(unify $x $x)
+
+(exec 0
+      (, (Apply $x)
+         (Match $c $p $t))
+      (, (exec (M $c)
+               (, (unify $x $p) (exec (M $c) $Mp $Mt))
+               (, (res $t)
+                  (- (exec (M $c) $Mp $Mt)) ))))
+
+(Match 0 (foo $x) (Inner Foo $x))
+(Match 1 (bar $x) (Inner Bar $x))
+(Match 2 $x (Fallback $x))
+
+(Apply (foo $x))

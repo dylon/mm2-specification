@@ -1,0 +1,7 @@
+; A program with no (exec ...) rules at all halts immediately;
+;; the final space is the initial space verbatim.
+;; Verifies SCH-HALT-EMPTY for the trivial case.
+
+(alpha)
+(beta)
+(gamma)

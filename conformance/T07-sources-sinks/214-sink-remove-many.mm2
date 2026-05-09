@@ -1,0 +1,9 @@
+; Source: MORK-main/kernel/src/main.rs:2205 (fn sink_remove_many)
+;; Extracted by verification/extract-inline-tests.py.
+(row 1 2 3)
+(col 3 4 5)
+(remove (tuple-concat $x $y $z))
+(remove (col $x $y $z))
+(remove (column-index $x))
+(remove (exec $x $y $z $w))
+(exec 0 (, (remove $x) $x) (O (- $x)))

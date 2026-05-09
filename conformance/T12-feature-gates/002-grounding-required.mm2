@@ -1,0 +1,7 @@
+; Feature-gate test: programs using (pure ...) sinks require the
+;; `grounding` feature. The harness's F-GATE-DECL skips this fixture
+;; on Kernel profiles or impls without grounding.
+
+(input racecar)
+(exec 0 (, (input $s))
+        (O (pure (reversed $r) $r (reverse_symbol $s))))

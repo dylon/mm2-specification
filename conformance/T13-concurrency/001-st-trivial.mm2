@@ -1,0 +1,2 @@
+; ST-trivial: any single-step program passes under the ST sub-profile.
+(hello world)

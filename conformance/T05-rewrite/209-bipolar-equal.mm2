@@ -1,0 +1,5 @@
+; Source: MORK-main/kernel/src/main.rs:554 (fn bipolar_equal)
+;; Extracted by verification/extract-inline-tests.py.
+(exec 0 (, (Something ($x Y $x Y))) (, MATCHED))
+
+(Something (X $y X $y))

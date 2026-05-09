@@ -1,0 +1,13 @@
+Usage: mork convert [OPTIONS] <INPUT_FORMAT> <OUTPUT_FORMAT> <PATTERN> <TEMPLATE> <INPUT_PATH> [OUTPUT_PATH]
+
+Arguments:
+  <INPUT_FORMAT>   
+  <OUTPUT_FORMAT>  
+  <PATTERN>        
+  <TEMPLATE>       
+  <INPUT_PATH>     
+  [OUTPUT_PATH]    
+
+Options:
+  -i, --instrumentation <INSTRUMENTATION>  [default: 1]
+  -h, --help                               Print help

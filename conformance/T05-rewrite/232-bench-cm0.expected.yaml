@@ -1,0 +1,16 @@
+final_space: |
+  (- (exec (M 0) (, (unify (foo $a) (foo $b)) (exec (M 0) $c $d)) (, (res (Inner Foo $b)) (- (exec (M 0) $c $d)))))
+  (- (exec (M 2) (, (unify (foo $a) $b) (exec (M 2) $c $d)) (, (res (Fallback $b)) (- (exec (M 2) $c $d)))))
+  (res (Fallback (foo $a)))
+  (res (Inner Foo $a))
+  (Apply (foo $a))
+  (unify $a $a)
+  (Match 0 (foo $a) (Inner Foo $a))
+  (Match 1 (bar $a) (Inner Bar $a))
+  (Match 2 $a (Fallback $a))
+stdout: ""
+terminates: true
+profile: Kernel
+sub_profile: ST
+features: []
+tags: [extracted]

@@ -1,0 +1,19 @@
+; Source: MORK-main/kernel/src/main.rs:4864 (fn exponential_fringe)
+;; Extracted by verification/extract-inline-tests.py.
+((step meet $k)
+ (, (num $k $1) (succ $k $sk) )
+ (, (num $sk (M $1))
+    (num $sk (W $1)) ))
+
+((step join $k)
+ (, (num $k (M $1)) (succ $k $sk)
+    (num $k (W $1)) )
+ (, (num $sk (C $1)) ))
+
+(num 0 Z)
+
+(exec (metta 0)
+      (, (exec (metta $k) $p1 $t1) (succ $k $sk)
+         ((step $x $k) $p0 $t0) )
+      (, (exec (0 $x) $p0 $t0)
+         (exec (metta $sk) $p1 $t1) ))

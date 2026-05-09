@@ -1,0 +1,5 @@
+; Duplicate insertions are no-ops; the space is a set.
+(foo)
+(foo)
+(foo)
+(bar)

@@ -1,0 +1,4 @@
+; Source: MORK-main/kernel/src/main.rs:1826 (fn source_act_two_bipolar_equal_crossed)
+;; Extracted by verification/extract-inline-tests.py.
+(Something (foo $x) (foo $x))
+(Else ($x bar) ($x bar))

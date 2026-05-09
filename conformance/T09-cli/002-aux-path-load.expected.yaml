@@ -1,0 +1,9 @@
+final_space: |
+  (echo 1)
+  (self-contained 1)
+stdout: ""
+terminates: true
+profile: Kernel
+sub_profile: ST
+features: []
+tags: [cli, mork-run, aux-path]

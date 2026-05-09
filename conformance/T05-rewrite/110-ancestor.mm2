@@ -1,0 +1,12 @@
+; Source: MORK-main/kernel/resources/ancestor.mm2 (illustrative subset)
+;; Family-tree closure with priority-locus staging.
+
+(parent alice bob)
+(parent bob carol)
+(parent carol dave)
+
+;; Stage 0: lift parent to ancestor (1 step).
+(exec 0 (, (parent $x $y)) (, (ancestor $x $y)))
+
+;; Stage 1: chain ancestor with parent (n+1 steps).
+(exec 1 (, (ancestor $x $y) (parent $y $z)) (, (ancestor $x $z) (exec 1 (, (ancestor $x $y) (parent $y $z)) (, (ancestor $x $z)))))

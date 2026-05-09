@@ -1,0 +1,9 @@
+final_space: |
+  (input racecar)
+  (reversed racecar)
+stdout: ""
+terminates: true
+profile: Core
+sub_profile: ST
+features: [grounding]
+tags: [feature-gates, grounding-required, pure-sink]

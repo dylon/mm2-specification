@@ -1,0 +1,33 @@
+final_space: |
+  (edge a b)
+  (edge a c)
+  (edge a d)
+  (edge a e)
+  (edge b c)
+  (edge b d)
+  (edge b e)
+  (edge c d)
+  (edge c e)
+  (edge d e)
+  (triangle a b c)
+  (triangle a b d)
+  (triangle a b e)
+  (triangle a c d)
+  (triangle a c e)
+  (triangle a d e)
+  (triangle b c d)
+  (triangle b c e)
+  (triangle b d e)
+  (triangle c d e)
+stdout: ""
+terminates: true
+profile: Kernel
+sub_profile: ST
+features: []
+tags: [rewrite, transitive-closure]
+notes: |
+  Three rules fire in lex order over the (exec ...) sub-trie:
+    rule 0: triangle -> 3 edges
+    rule 1: edge transitive closure
+    rule 2: any 3 edges forming a closed triple -> triangle
+  Final space: 10 edges + 10 triangles (closed under transitivity).

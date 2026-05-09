@@ -1,0 +1,4 @@
+; Source: MORK-main/kernel/src/main.rs:2020 (fn source_cmp_ne)
+;; Extracted by verification/extract-inline-tests.py.
+(VAL X) (VAL Y) (VAL Z)
+(exec 0 (I (!= (VAL $x) (VAL $y) ) ) (, (OUT ($x != $y)) ))

@@ -1,0 +1,5 @@
+; Source: MORK-main/kernel/src/main.rs:2499 (fn sink_sum_literal)
+;; Extracted by verification/extract-inline-tests.py.
+(foo 1) (foo 2) (foo 3)
+(exec 0 (, (foo $x)) (O (sum (correct) 6 $x)))
+(exec 0 (, (foo $x)) (O (sum (incorrect) 5 $x)))

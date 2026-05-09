@@ -1,0 +1,6 @@
+; Source: MORK-main/kernel/src/main.rs:361 (fn variable_priority)
+;; Extracted by verification/extract-inline-tests.py.
+(A Z)
+(exec $p
+      (, (A $x))
+      (, (B $x)))

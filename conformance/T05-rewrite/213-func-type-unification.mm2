@@ -1,0 +1,7 @@
+; Source: MORK-main/kernel/src/main.rs:739 (fn func_type_unification)
+;; Extracted by verification/extract-inline-tests.py.
+(a (: $a A))
+(b (: f (-> A)))
+(exec 0 (, (a (: ($f) A))
+           (b (: $f (-> A))))
+        (, (c OK)))

@@ -1,0 +1,9 @@
+final_space: |
+  (mysym foo)
+  (myconcat _foo_bar)
+stdout: ""
+terminates: true
+profile: Core
+sub_profile: ST
+features: [grounding]
+tags: [extracted]

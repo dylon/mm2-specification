@@ -1,0 +1,7 @@
+; Source: MORK-main/kernel/src/main.rs:2316 (fn sink_add_remove_var)
+;; Extracted by verification/extract-inline-tests.py.
+(foo a)
+(exec 0
+  (, (foo $x))
+  (O (- (foo $x))
+     (+ (bar $x))))

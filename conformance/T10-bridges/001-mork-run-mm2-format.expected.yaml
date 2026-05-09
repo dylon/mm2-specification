@@ -1,0 +1,14 @@
+final_space: |
+  (json-key alpha)
+  (json-key beta)
+stdout: ""
+terminates: true
+profile: Kernel
+sub_profile: ST
+features: []
+tags: [bridges, mm2-format, roundtrip]
+notes: |
+  JSON and CSV bridges (§16) are exercised via mork convert which
+  takes alternate input formats. v0.1.0 ships this minimal MM2
+  pass-through fixture; full mork-convert tests are reserved for
+  v0.2.0 once CSV input wiring is complete (§E.3).

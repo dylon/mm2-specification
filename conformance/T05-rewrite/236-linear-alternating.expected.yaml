@@ -1,0 +1,10 @@
+final_space: |
+  (num Z)
+  ((step join) (, (tojoin (M $a)) (tojoin (W $a))) (, (num (C $a))))
+  ((step meet) (, (num $a)) (, (tojoin (M $a)) (tojoin (W $a))))
+stdout: ""
+terminates: true
+profile: Kernel
+sub_profile: ST
+features: []
+tags: [extracted]

@@ -1,0 +1,4 @@
+; Source: MORK-main/kernel/src/main.rs:1998 (fn source_cmp_eq_var_constraint)
+;; Extracted by verification/extract-inline-tests.py.
+(E ($x $x $x))
+(exec 0 (I (== (E ($x $x $x)) $e)) (, (show $e) ))

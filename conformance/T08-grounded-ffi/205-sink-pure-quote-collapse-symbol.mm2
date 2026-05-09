@@ -1,0 +1,7 @@
+; Source: MORK-main/kernel/src/main.rs:1058 (fn sink_pure_quote_collapse_symbol)
+;; Extracted by verification/extract-inline-tests.py.
+(mysym foo)
+
+(exec 0 (, (mysym $x))
+        (O (pure (myconcat $i) $i (collapse_symbol ('(_ $x _ bar)) )))
+)

@@ -1,0 +1,18 @@
+profile: Kernel
+notes: |
+  Kernel profile covers the surface language and the operational core:
+  lexical structure, syntactic forms, atom model, byte encoding, set-
+  semantic spaces, exec rewrite directive, trie-prefix scheduler, and
+  byte-exact determinism.
+
+  Required test suites: T01–T07.
+
+  No grounded extensions; the (pure ...), (wasm ...), and (z3 ...)
+  sinks are not exercised. std.mm2 is opt-in (must be loaded via
+  --aux-path), so (std (get ...)) facts are NOT implicitly available.
+
+  Concurrency sub-profile: ST.
+
+features: []
+
+expected_failures: []

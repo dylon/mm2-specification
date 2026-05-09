@@ -1,0 +1,12 @@
+; Source: MORK-main/kernel/src/main.rs:2384 (fn sink_unify)
+;; Extracted by verification/extract-inline-tests.py.
+(set 0 (a $y))
+(set 0 ($x b))
+
+(set 1 (foo $x $y $y $y (bar baz) (expr) $_ ))
+(set 1 (foo $x $y $z $z (bar baz) $e (one $e $_) ))
+(set 1 (foo $x $z $y $z (bar baz) $e (one $_ (some $e)) ))
+
+
+(exec 0 (, (set 0 $e)) (O (U (out 0 $e))))
+(exec 0 (, (set 1 $e)) (O (U (out 1 $e))))

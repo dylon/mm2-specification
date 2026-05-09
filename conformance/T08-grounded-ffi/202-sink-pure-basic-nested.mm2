@@ -1,0 +1,8 @@
+; Source: MORK-main/kernel/src/main.rs:958 (fn sink_pure_basic_nested)
+;; Extracted by verification/extract-inline-tests.py.
+(A 0 123)
+(A 1 racecar)
+(A 2 "nipson anomemata me monan opsin")
+
+(exec 0 (, (A $i $s))
+        (O (pure (B $i $rs) $rs (reverse_symbol (reverse_symbol $s)))))

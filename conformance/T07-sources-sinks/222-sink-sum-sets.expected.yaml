@@ -1,0 +1,18 @@
+final_space: |
+  (set ten 2)
+  (set ten 3)
+  (set ten 5)
+  (set five 0)
+  (set five 1)
+  (set five 4)
+  (set three 1)
+  (set three 2)
+  (set ten contains 10 elements)
+  (set five contains 5 elements)
+  (set three contains 3 elements)
+stdout: ""
+terminates: true
+profile: Kernel
+sub_profile: ST
+features: []
+tags: [extracted]

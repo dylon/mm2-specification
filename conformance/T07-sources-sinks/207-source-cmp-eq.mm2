@@ -1,0 +1,5 @@
+; Source: MORK-main/kernel/src/main.rs:1892 (fn source_cmp_eq)
+;; Extracted by verification/extract-inline-tests.py.
+(LHS (foo $y))
+(RHS ($x bar))
+(exec 0 (I (BTM (LHS $p)) (== (RHS $p) $o) ) (, (REM $o) ))

@@ -1,0 +1,5 @@
+; Tests that $x in a single top-level expression is interned at index 0
+;; and the second $x is VarRef(0). The second top-level expression has its
+;; own fresh interner.
+(parent $x $y $x)
+(another $x $y $x)

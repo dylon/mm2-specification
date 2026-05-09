@@ -1,0 +1,5 @@
+; Source: MORK-main/kernel/src/main.rs:1939 (fn source_sink_cmp_eq_remove_both)
+;; Extracted by verification/extract-inline-tests.py.
+(LHS (foo $y))
+(RHS ($x bar))
+(exec 0 (I (== (LHS $p) $lhs) (== (RHS $p) $rhs) ) (O (- $lhs) (- $rhs) (+ (RES $p)) ))

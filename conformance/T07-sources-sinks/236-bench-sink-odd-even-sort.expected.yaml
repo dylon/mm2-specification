@@ -1,0 +1,10 @@
+final_space: |
+  ((phase $a) (, (parity $b $a) (succ $b $c) (A $b $d) (A $c $e) (lt $e $d)) (O (- (A $b $d)) (- (A $c $e)) (+ (A $b $e)) (+ (A $c $d))))
+  (phase 0 odd)
+  (phase 1 even)
+stdout: ""
+terminates: true
+profile: Kernel
+sub_profile: ST
+features: []
+tags: [extracted]

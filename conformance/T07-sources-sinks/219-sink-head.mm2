@@ -1,0 +1,6 @@
+; Source: MORK-main/kernel/src/main.rs:2448 (fn sink_head)
+;; Extracted by verification/extract-inline-tests.py.
+(foo 1) (foo 2) (foo 3)
+(bar x) (bar y)
+(baz P) (baz Q) (baz R)
+(exec 0 (, (foo $x) (bar $y) (baz $z)) (O (head 7 (cux $z $y $x))))

@@ -1,0 +1,5 @@
+; Source: MORK-main/kernel/src/main.rs:455 (fn positive_equal)
+;; Extracted by verification/extract-inline-tests.py.
+(exec 0 (, (Something $repeated $repeated)) (, MATCHED))
+
+(Something (very specific) (very specific))

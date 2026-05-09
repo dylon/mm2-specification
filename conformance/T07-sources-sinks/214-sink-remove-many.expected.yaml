@@ -1,0 +1,12 @@
+final_space: |
+  (remove (column-index $a))
+  (remove (col $a $b $c))
+  (remove (tuple-concat $a $b $c))
+  (remove (exec $a $b $c $d))
+  (row 1 2 3)
+stdout: ""
+terminates: true
+profile: Kernel
+sub_profile: ST
+features: []
+tags: [extracted]

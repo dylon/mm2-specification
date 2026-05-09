@@ -1,0 +1,27 @@
+final_space: |
+  (data (Outer (Inner "piranha")))
+  (data (Outer (Inner "capybara")))
+  (rest (Outer (Inner "piranha")))
+  (rest (Outer (Inner "capybara")))
+  (found_capybara (Outer (Inner "capybara")))
+  (found Inner (Outer $a) 2)
+  (peel0 (Inner "piranha") $a (Outer $a))
+  (peel0 (Inner "capybara") $a (Outer $a))
+  (peel0 Outer $a ($a (Inner "piranha")))
+  (peel0 Outer $a ($a (Inner "capybara")))
+  (peel1 Inner $a (Outer ($a "piranha")))
+  (peel1 Inner $a (Outer ($a "capybara")))
+  (peel1 "piranha" $a (Outer (Inner $a)))
+  (peel1 "capybara" $a (Outer (Inner $a)))
+  (lensOf ($a) $a $b ($b))
+  (lensOf ($a $b) $a $c ($c $b))
+  (lensOf ($a $b) $b $c ($a $c))
+  (lensOf ($a $b $c) $a $d ($d $b $c))
+  (lensOf ($a $b $c) $b $d ($a $d $c))
+  (lensOf ($a $b $c) $c $d ($a $b $d))
+stdout: ""
+terminates: true
+profile: Kernel
+sub_profile: ST
+features: []
+tags: [extracted]

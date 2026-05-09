@@ -1,0 +1,9 @@
+final_space: |
+  (bar 1)
+  (foo 1)
+stdout: ""
+terminates: true
+profile: Kernel
+sub_profile: ST
+features: []
+tags: [sink, add]

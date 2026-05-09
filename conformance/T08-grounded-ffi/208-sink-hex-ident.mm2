@@ -1,0 +1,7 @@
+; Source: MORK-main/kernel/src/main.rs:1136 (fn sink_hex_ident)
+;; Extracted by verification/extract-inline-tests.py.
+(mysym foo)
+
+(exec 0 (, (mysym $x))
+        (O (pure (result $i) $i (decode_hex (encode_hex $x)) ))
+)

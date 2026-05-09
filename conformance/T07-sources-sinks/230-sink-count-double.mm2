@@ -1,0 +1,14 @@
+; Source: MORK-main/kernel/src/main.rs:2844 (fn sink_count_double)
+;; Extracted by verification/extract-inline-tests.py.
+(item a)
+(item b)
+(item c)
+(item2 a)
+(item2 b)
+(item2 c)
+(item2 d)
+
+(exec 0
+  (, (item $x) (item2 $y))
+  (O (count (count-1 $k) $k $x)
+     (count (count-2 $j) $j $y)))

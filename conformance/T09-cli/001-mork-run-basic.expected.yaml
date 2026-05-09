@@ -1,0 +1,10 @@
+final_space: |
+  (cli-test 1)
+  (cli-test 2)
+  (cli-test 3)
+stdout: ""
+terminates: true
+profile: Kernel
+sub_profile: ST
+features: []
+tags: [cli, mork-run]

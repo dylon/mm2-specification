@@ -1,0 +1,17 @@
+final_space: |
+  (lensOf ($a $b) $b $c ($a $c))
+  (lensOf ($a $b $c) $b $d ($a $d $c))
+  (lensOf ($a $b $c) $c $d ($a $b $d))
+  (lensOf ($a $b $c $d) $b $e ($a $e $c $d))
+  (lensOf ($a $b $c $d) $c $e ($a $b $e $d))
+  (lensOf ($a $b $c $d) $d $e ($a $b $c $e))
+  (lensOf ($a $b $c $d $e) $b $f ($a $f $c $d $e))
+  (lensOf ($a $b $c $d $e) $c $f ($a $b $f $d $e))
+  (lensOf ($a $b $c $d $e) $d $f ($a $b $c $f $e))
+  (lensOf ($a $b $c $d $e) $e $f ($a $b $c $d $f))
+stdout: ""
+terminates: true
+profile: Kernel
+sub_profile: ST
+features: []
+tags: [extracted]

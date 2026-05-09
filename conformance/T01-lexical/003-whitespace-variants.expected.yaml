@@ -1,0 +1,10 @@
+final_space: |
+  (a b c)
+  (d e f)
+  (g h i)
+stdout: ""
+terminates: true
+profile: Kernel
+sub_profile: ST
+features: []
+tags: [whitespace, parser]

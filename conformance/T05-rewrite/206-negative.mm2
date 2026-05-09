@@ -1,0 +1,5 @@
+; Source: MORK-main/kernel/src/main.rs:479 (fn negative)
+;; Extracted by verification/extract-inline-tests.py.
+(exec 0 (, (Something (very specific))) (, MATCHED))
+
+(Something $unspecific)

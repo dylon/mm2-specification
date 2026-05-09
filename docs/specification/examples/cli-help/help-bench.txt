@@ -1,0 +1,7 @@
+Usage: mork bench [ONLY]
+
+Arguments:
+  [ONLY]  [default: default]
+
+Options:
+  -h, --help  Print help

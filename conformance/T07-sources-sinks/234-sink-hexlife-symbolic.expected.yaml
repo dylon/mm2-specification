@@ -1,0 +1,22 @@
+final_space: |
+  (alive ((S Z) (S Z) (S (S Z))))
+  (alive (Z (S (S (S Z))) (S Z)))
+  (cell dies 0)
+  (cell dies 1)
+  (cell dies 3)
+  (cell dies 4)
+  (cell dies 5)
+  (cell dies 6)
+  (cell lives 2)
+  (neighbors ((S $a) $b $c) ($a (S $b) $c))
+  (neighbors ((S $a) $b $c) ($a $b (S $c)))
+  (neighbors ($a (S $b) $c) ((S $a) $b $c))
+  (neighbors ($a (S $b) $c) ($a $b (S $c)))
+  (neighbors ($a $b (S $c)) ((S $a) $b $c))
+  (neighbors ($a $b (S $c)) ($a (S $b) $c))
+stdout: ""
+terminates: true
+profile: Kernel
+sub_profile: ST
+features: []
+tags: [extracted]

@@ -1,0 +1,5 @@
+; Source: MORK-main/kernel/src/main.rs:788 (fn top_level_match)
+;; Extracted by verification/extract-inline-tests.py.
+($f)
+f
+(exec 0 (, ($f) $f) (, OK))

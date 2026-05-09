@@ -1,0 +1,10 @@
+; Source: MORK-main/kernel/resources/transitive.mm2:1-9
+;; Three triangles → edges → transitive closure → triangles back.
+
+(triangle a b c)
+(triangle b c d)
+(triangle c d e)
+
+(exec 0 (, (triangle $a $b $c)) (, (edge $a $b) (edge $b $c) (edge $a $c)))
+(exec 1 (, (edge $a $b) (edge $b $c)) (, (edge $a $c)))
+(exec 2 (, (edge $a $b) (edge $b $c) (edge $a $c)) (, (triangle $a $b $c)))

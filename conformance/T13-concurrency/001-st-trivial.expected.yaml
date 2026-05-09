@@ -1,0 +1,8 @@
+final_space: |
+  (hello world)
+stdout: ""
+terminates: true
+profile: Full
+sub_profile: ST
+features: []
+tags: [concurrency, st, trivial]

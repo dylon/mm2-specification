@@ -1,0 +1,9 @@
+final_space: |
+  (Something (very specific))
+  MATCHED
+stdout: ""
+terminates: true
+profile: Kernel
+sub_profile: ST
+features: []
+tags: [extracted]

@@ -1,0 +1,15 @@
+final_space: |
+  (parent $a $b $a)
+  (another $a $b $a)
+stdout: ""
+terminates: true
+profile: Kernel
+sub_profile: ST
+features: []
+tags: [variable, interner, syntax]
+notes: |
+  MORK normalizes variable names via the VARNAMES table at
+  expr/lib.rs:887: index 0 -> $a, 1 -> $b, etc. So $x and $y in the
+  source become $a and $b in the dump. The repeated $a in each line
+  reflects the back-reference produced by the per-top-level interner
+  (S-VAR-REF) — both lines have a fresh interner.

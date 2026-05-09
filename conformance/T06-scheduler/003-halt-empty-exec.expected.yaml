@@ -1,0 +1,10 @@
+final_space: |
+  (alpha)
+  (beta)
+  (gamma)
+stdout: ""
+terminates: true
+profile: Kernel
+sub_profile: ST
+features: []
+tags: [scheduler, halt-empty-exec, no-rules]

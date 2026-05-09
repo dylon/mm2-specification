@@ -1,0 +1,7 @@
+; Source: MORK-main/kernel/src/main.rs:1084 (fn sink_pure_explode_collapse_ident)
+;; Extracted by verification/extract-inline-tests.py.
+(mysym foo)
+
+(exec 0 (, (mysym $x))
+        (O (pure (result $i) $i (collapse_symbol (explode_symbol $x)) ))
+)

@@ -1,0 +1,14 @@
+; Source: MORK-main/kernel/src/main.rs:1189 (fn sink_even_half)
+;; Extracted by verification/extract-inline-tests.py.
+(xs 0 10)
+(xs 1 11)
+(xs 2 12)
+(xs 3 13)
+(xs 4 14)
+
+(exec 0 (, (xs $i $v))
+        (O (pure (half $i $h) $h
+          (ifnz (u8_xnor (mod_i8 (i8_from_string $v) (i8_from_string 2)) (u8_zeros))
+           then (i8_to_string (div_i8 (i8_from_string $v) (i8_from_string 2))))
+        ))
+)

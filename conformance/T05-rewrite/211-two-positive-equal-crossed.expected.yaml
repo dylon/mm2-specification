@@ -1,0 +1,10 @@
+final_space: |
+  (Else (foo bar) (bar baz))
+  (Something (foo bar) (bar baz))
+  MATCHED
+stdout: ""
+terminates: true
+profile: Kernel
+sub_profile: ST
+features: []
+tags: [extracted]

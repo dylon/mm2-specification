@@ -1,0 +1,12 @@
+Usage: mork run [OPTIONS] <INPUT_PATH> [OUTPUT_PATH]
+
+Arguments:
+  <INPUT_PATH>   
+  [OUTPUT_PATH]  
+
+Options:
+      --steps <STEPS>                      [default: 1000000000000000]
+      --instrumentation <INSTRUMENTATION>  [default: 1]
+      --timing                             
+      --aux-path <AUX_PATH>                
+  -h, --help                               Print help

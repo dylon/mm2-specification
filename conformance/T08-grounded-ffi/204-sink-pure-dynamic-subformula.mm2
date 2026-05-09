@@ -1,0 +1,17 @@
+; Source: MORK-main/kernel/src/main.rs:1022 (fn sink_pure_dynamic_subformula)
+;; Extracted by verification/extract-inline-tests.py.
+(inputfile 0 (arg 1390) (arg 0.9257))
+(inputfile 1 (arg 3490) (arg 1.2329))
+
+(normalize $e (div_f64 (sum_f64 (f64_from_string 1.0) $e) (f64_from_string 10.0)))
+
+
+(exec 0
+  (, (inputfile $i (arg $x) (arg $y)) (normalize
+        (product_f64 (i64_as_f64 (i64_from_string $x)) (f64_from_string $y))
+        $normalized
+    ))
+  (O (pure (result $i $res) $res (f64_to_string
+     $normalized
+  )))
+)

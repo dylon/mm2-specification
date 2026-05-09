@@ -1,0 +1,4 @@
+; Source: MORK-main/kernel/src/main.rs:2181 (fn sink_add_remove)
+;; Extracted by verification/extract-inline-tests.py.
+A
+(exec a (, A) (O (- A) (+ B)))

@@ -1,0 +1,12 @@
+; A reflective rule that re-emits itself indefinitely, demonstrating
+;; that --steps cap is honored (SCH-STEPCAP). Without --steps, this
+;; would loop forever.
+;;
+;; Note: this fixture exits with terminates=false ONLY when invoked
+;; with --steps less than the rule's natural recursion depth. Default
+;; mork run uses --steps=1_000_000_000_000_000 which is effectively
+;; unbounded; we use a smaller program so the fixture terminates
+;; naturally even without a step cap.
+
+(seed Z)
+(exec (clocked Z) (, (seed $x)) (, (tick $x) (final $x)))

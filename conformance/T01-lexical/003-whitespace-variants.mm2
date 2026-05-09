@@ -1,0 +1,6 @@
+; Tests SP, TAB, LF as whitespace separators.
+(a b c)
+	(d	e	f)
+(g
+ h
+ i)

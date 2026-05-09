@@ -1,0 +1,21 @@
+final_space: |
+  (left a)
+  (left b)
+  (paired a c)
+  (paired a d)
+  (paired b c)
+  (paired b d)
+  (right c)
+  (right d)
+stdout: ""
+terminates: true
+profile: Full
+sub_profile: ST
+features: []
+tags: [feature-gates, specialize-io-identity, sources-sinks-overlap]
+notes: |
+  Multi-pattern conjunction: 2 lefts × 2 rights = 4 paired atoms.
+  Verifies that a 2-pattern (R-PAT-CC) rule produces the Cartesian
+  product of bindings via §06.2 R-PAT-CC and §08 M-MULTI.
+  Also fed to feature-gate-identity.sh as a representative cross-
+  product fixture.

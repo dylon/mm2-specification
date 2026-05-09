@@ -1,0 +1,6 @@
+; Smoke test for `mork run`.
+;; Just three facts; mork should load them, execute zero steps, and dump.
+
+(cli-test 1)
+(cli-test 2)
+(cli-test 3)

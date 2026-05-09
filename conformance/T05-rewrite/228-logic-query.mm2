@@ -1,0 +1,4 @@
+; Source: MORK-main/kernel/src/main.rs:3268 (fn logic_query)
+;; Extracted by verification/extract-inline-tests.py.
+; (exec 0 (, (axiom $x) (axiom $x)) (, (combined $x)))
+(exec 0 (, (axiom (= $lhs $rhs)) (axiom (= $rhs $lhs))) (, (reversed $lhs $rhs)))

@@ -1,0 +1,7 @@
+; Source: MORK-main/kernel/src/main.rs:2817 (fn source_sink_act_readback)
+;; Extracted by verification/extract-inline-tests.py.
+(foo 1) (foo 2) (foo 3)
+(bar x) (bar y)
+(baz P) (baz Q) (baz R)
+(exec 0 (, (foo $x) (bar $y) (baz $z)) (O (+ (cux $z $y $x)) (ACT source_sink_act_readback (cuux $z $y $x))))
+(exec 1 (I (ACT source_sink_act_readback (cuux $x $y $z))) (, (cuux $x $y $z)))

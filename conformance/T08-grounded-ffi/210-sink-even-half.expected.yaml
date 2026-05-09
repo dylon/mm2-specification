@@ -1,0 +1,17 @@
+final_space: |
+  (xs 0 10)
+  (xs 1 11)
+  (xs 2 12)
+  (xs 3 13)
+  (xs 4 14)
+  (half 0 5)
+  (half 1 5)
+  (half 2 6)
+  (half 3 6)
+  (half 4 7)
+stdout: ""
+terminates: true
+profile: Core
+sub_profile: ST
+features: [grounding]
+tags: [extracted]
